@@ -1,4 +1,11 @@
 {
+ "redirects": [
+  {
+   "source": "/",
+   "destination": "/v1/index.html",
+   "permanent": false
+  }
+ ],
  "headers": [
   {
    "source": "/(.*)",
