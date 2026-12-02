@@ -4,6 +4,11 @@
    "source": "/",
    "destination": "/v1/index.html",
    "permanent": false
+  },
+  {
+   "source": "/v2/:path*",
+   "destination": "/v1/:path*",
+   "permanent": false
   }
  ],
  "headers": [
