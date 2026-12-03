@@ -9,6 +9,21 @@
    "source": "/v2/:path*",
    "destination": "/v1/:path*",
    "permanent": false
+  },
+  {
+   "source": "/clinique",
+   "destination": "/clinique/index.html",
+   "permanent": false
+  },
+  {
+   "source": "/sav",
+   "destination": "/sav/index.html",
+   "permanent": false
+  },
+  {
+   "source": "/v1",
+   "destination": "/v1/index.html",
+   "permanent": false
   }
  ],
  "headers": [
